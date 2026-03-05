@@ -7,15 +7,10 @@
     <title>Árfolyamváltás API</title>
 </head>
 <body>
-
     <div>
         <h1>Valutaváltó</h1>
         <label for="huf">Összeg (HUF)</label>
         <input type="number" name="huf" id="huf">
-        <br>
-
-        <label for="masik" >Össszeg (Célvaluta)</label>
-        <input type="number" name="masik" id="masik" readonly> 
         <br>
         <label for="value">Célvaluta:</label>
         <select name="valuta" id="valuta">
@@ -25,6 +20,10 @@
         </select>
         <br>
         <button id="atvaltas">Átváltás</button>
+        <br>
+        <br>    
+        <label for="masik" >Összeg (Célvaluta)</label>
+        <input type="number" name="masik" id="masik" readonly> 
     </div>
     <script src="script.js"></script>
 </body>
